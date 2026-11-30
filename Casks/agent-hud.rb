@@ -1,8 +1,8 @@
 # Homebrew cask for Agent HUD. scripts/release.sh fills in the version and checksum and publishes this
 # to github.com/KylerHil/homebrew-tap as Casks/agent-hud.rb. Edit it here, not in the tap.
 cask "agent-hud" do
-  version "1.8.0"
-  sha256 "a6b7d792d79754b1c7966ea4da730641993cc9239aebfd2ed36e4db33ccc1f36"
+  version "1.8.1"
+  sha256 "5386f5ca8a30f37bcc2e2ae8987d7624091e6b85376600bd171a17d7fa0e2c4e"
 
   url "https://github.com/KylerHil/agent-hud/releases/download/v#{version}/AgentHUD-#{version}.zip"
   name "Agent HUD"
